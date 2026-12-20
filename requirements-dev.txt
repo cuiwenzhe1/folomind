@@ -1,0 +1,5 @@
+# Source profile for CPython 3.12. Windows requires a separate device check.
+PyMuPDF==1.28.2
+reportlab==4.4.9
+Pillow==13.0.0
+charset-normalizer==3.5.3

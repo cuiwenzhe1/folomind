@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'">
+<title>1 月 2 日，我在这页上补了什么？ · 拾页</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;padding:26px 5vw 40px;max-width:1220px;color:#151a24;background:#f4f6fb;font:16px/1.7 system-ui,sans-serif}
+header,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{padding-bottom:16px;border-bottom:1px solid #dce1ef}
+b{color:#274dd7}small,footer{color:#56617a;font-size:14px}
+h1{font-size:clamp(25px,3.4vw,38px);line-height:1.35;margin:.8em 0 .25em;letter-spacing:-.03em}
+p{margin:.45em 0 1em}main{margin-top:22px;display:grid;grid-template-columns:1.12fr 1fr;gap:4%;align-items:start}
+section,article{background:white;border-radius:16px;border:1px solid #dce1ef;padding:18px}
+article{margin-bottom:16px;padding:18px 22px}article p:last-child{margin-bottom:0}
+img{width:100%;display:block}nav{padding-bottom:12px;border-bottom:1px solid #e6ebf6}
+label,summary{cursor:pointer;font-weight:600}
+label{padding:6px 14px;border-radius:8px;font-size:14px}
+section>input{position:absolute;opacity:0;width:1px;height:1px}
+#all:checked~nav [for=all],#day:checked~nav [for=day]{background:#274dd7;color:white}
+#all:focus-visible~nav [for=all],#day:focus-visible~nav [for=day]{outline:3px solid #e28f20}
+#all:checked~.day,#day:checked~.all{display:none}
+h2{font-size:19px;margin:0 0 8px}summary{color:#274dd7;padding:6px 0}
+details img{max-width:100%;margin:10px auto}article>img{width:100%;margin:8px auto}
+footer{margin-top:20px}
+@media(max-width:780px){main{display:block}section{margin-bottom:16px}body{padding:16px}small{font-size:13px}}
+</style>
+<header><strong><b>FoloMind</b> 拾页</strong><small>本地演示 · {{version}} · 合成笔记</small></header>
+<h1>1 月 2 日，我在这页上补了什么？</h1>
+<p>搜「TCP 流量控制」，再限定动笔日期，找到了《流量控制》第 1 页。切换两张图，看看哪几笔变成了粉色。</p>
+<main>
+<section>
+<input id="all" type="radio" name="view" aria-label="原页">
+<input id="day" type="radio" name="view" aria-label="突出显示 1 月 2 日的笔迹" checked>
+<nav><small>第 1 / 2 页</small><div><label for="all">原页</label><label for="day">高亮 1 月 2 日</label></div></nav>
+<img class="day" alt="题图下的勾、第一条下划线和选项 B 的圈被标为粉色" src="data:image/png;base64,{{marked}}">
+<img class="all" alt="原页五笔全为蓝色，含题图、推导和答案" src="data:image/png;base64,{{plain}}">
+<small>标题下那一笔写在 1 月 1 日。第二句下的线没有可靠日期，保留原色。</small>
+</section>
+<aside>
+<article><h2>只看这一小块，能批改吗？</h2>
+<img alt="局部保留完整题干、三个选项和圈出的 B" src="data:image/png;base64,{{answer}}">
+<p>从圈出的 B 向上找，能读到题干。要判断对错，还需回看上方题图中的接收窗口和已发未确认的字节数。</p>
+<details><summary>对照题图，核对答案</summary>
+<p>题目只考虑流量控制。窗口为 6 KB，其中 2 KB 已发未确认，还能发 4 KB。选 B。</p></details>
+</article>
+<article><h2>3 个区域，就有 3 道题吗？</h2>
+<p>这里有一个勾、一条下划线和一个圈。点开前两个局部，会发现它们旁边是同一张题图。</p>
+<details><summary>看勾旁边的题图</summary><img alt="第一处局部，保留上方的窗口图" src="data:image/png;base64,{{tick}}"></details>
+<details><summary>看下划线旁边的题图</summary><img alt="第二处局部，同一张窗口图" src="data:image/png;base64,{{line}}"></details>
+</article>
+</aside>
+</main>
+<footer>正文命中来自 PDF 文字层，日期来自笔画记录。图片由本地读取引擎生成，讲解为预写示例。本页无需联网，也没有调用 AI。</footer>
+</html>

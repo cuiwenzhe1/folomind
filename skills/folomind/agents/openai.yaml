@@ -1,0 +1,3 @@
+interface:
+  display_name: "FoloMind 拾页"
+  short_description: "按日期和关键词查找本地手写笔记、教材与截图，核对原页和批注"
